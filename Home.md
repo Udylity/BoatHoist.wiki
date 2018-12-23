@@ -1,5 +1,7 @@
 Welcome to the BoatHoist wiki!
 
+[Video](https://drive.google.com/file/d/19UlLatTBJt58zgjPYY_8yGCP4qowUKi2_g/view)
+
 ***
 
 <img src="http://drive.google.com/uc?export=view&id=15ks3gmZ5j02maM2AcnhTv8P0sJAugXBnHw" height="275px">
